@@ -1,6 +1,6 @@
 grumphp:
   git_hook_variables:
-    EXEC_GRUMPHP_COMMAND: fin run-cli --image=docksal/cli:php8.2-3.6 php
+    EXEC_GRUMPHP_COMMAND: fin run-cli --image=docksal/cli:php8.4-3.12 php
   stop_on_failure: false
   ignore_unstaged_changes: true
   tasks:
